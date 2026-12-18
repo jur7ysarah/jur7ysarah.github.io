@@ -1,0 +1,897 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>琪棋久久_琪棋久久桌面积木_琪棋久久棋艺文化</title>
+<meta name="description" content="琪棋久久是专注国风棋艺生活方式的品牌，提供桌面棋具、棋艺课程与玩家社群，陪你久长时间候弈。">
+<meta name="keywords" content="琪棋久久,棋艺文化,桌面棋具,棋类课程,国风桌游">
+<meta name="author" content="琪棋久久品牌">
+<meta property="og:title" content="琪棋久久_琪棋久久桌面积木_琪棋久久棋艺文化">
+<meta property="og:description" content="琪棋久久是专注国风棋艺生活方式的品牌，提供桌面棋具、棋艺课程与玩家社群。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7f8f;
+  --accent:#c8862a;
+  --ink:#1c2430;
+  --muted:#5d6b7a;
+  --line:#d9e1e8;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,78,121,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  font-family:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:rgba(200,134,42,.28)}
+
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--brand);
+  display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo .dot{
+  width:16px;height:16px;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,var(--accent),var(--brand-2));
+  box-shadow:0 0 0 3px rgba(47,127,143,.16);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.5rem .72rem;border-radius:999px;color:var(--ink);
+  font-size:.94rem;font-weight:600;text-decoration:none;transition:.25s;
+}
+.nav a:hover{background:rgba(31,78,121,.08);color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .6rem;font-size:1.1rem;color:var(--brand);cursor:pointer;
+}
+.nav-toggle:hover{background:rgba(31,78,121,.08)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#e9f2f6 0%,#f7fbfc 45%,#fdf6ea 100%);
+  padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.2rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vh;width:46vw;height:46vw;
+  background:radial-gradient(circle at 50% 50%,rgba(47,127,143,.16),transparent 65%);
+  border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center;position:relative;z-index:1}
+.badge{
+  display:inline-block;padding:.28rem .8rem;border-radius:999px;
+  background:rgba(31,78,121,.10);color:var(--brand);
+  font-size:.8rem;font-weight:700;letter-spacing:.08em;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;margin:.9rem 0 .8rem;
+  letter-spacing:.01em;color:#12314c;
+}
+.hero h1 .hl{
+  background:linear-gradient(180deg,transparent 62%,rgba(200,134,42,.34) 62%);
+}
+.hero p.lead{font-size:clamp(.98rem,1.5vw,1.1rem);color:#3c4b5a;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;text-decoration:none;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,78,121,.24)}
+.btn-primary:hover{background:#17405f;text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);background:#f2f9fa;text-decoration:none}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);position:relative;
+  border:1px solid rgba(255,255,255,.7);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.5rem 1.2rem .9rem;
+  background:linear-gradient(transparent,rgba(12,32,48,.82));
+  color:#fff;font-size:.86rem;
+}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2rem;
+  max-width:36rem;
+}
+.hero-stats div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.85rem .9rem}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand);letter-spacing:.02em}
+.hero-stats span{font-size:.8rem;color:var(--muted)}
+
+/* Sections */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head .eyebrow{
+  font-size:.8rem;font-weight:800;letter-spacing:.16em;color:var(--brand-2);text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:.35rem 0 .6rem;color:#12314c;line-height:1.35;
+}
+.section-head p{color:var(--muted);font-size:.98rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.35rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.35rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(47,127,143,.45)}
+.card h3{font-size:1.08rem;margin-bottom:.5rem;color:#12314c}
+.card p{font-size:.94rem;color:var(--muted)}
+.card .tag{
+  display:inline-block;margin-top:.85rem;font-size:.76rem;font-weight:700;
+  color:var(--brand-2);background:rgba(47,127,143,.10);padding:.2rem .62rem;border-radius:999px;
+}
+
+/* Feature list */
+.feature{
+  display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;
+}
+.feature.reverse .feature-media{order:-1}
+.feature-media img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.feature h3{font-size:clamp(1.15rem,2vw,1.5rem);color:#12314c;margin-bottom:.7rem}
+.feature p{color:var(--muted);margin-bottom:.9rem}
+.checks{display:grid;gap:.5rem}
+.checks li{
+  position:relative;padding-left:1.55rem;font-size:.95rem;color:#33414f;
+}
+.checks li::before{
+  content:"";position:absolute;left:0;top:.55rem;width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+}
+
+/* Products filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1rem;font-size:.88rem;font-weight:700;color:var(--muted);cursor:pointer;transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.product-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.25rem}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s;
+}
+.product:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.product img{aspect-ratio:1/1;object-fit:cover;width:100%}
+.product-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.product-body h3{font-size:1rem;color:#12314c;margin-bottom:.35rem}
+.product-body .price{color:var(--accent);font-weight:800;font-size:.98rem;margin-bottom:.55rem}
+.product-body p{font-size:.86rem;color:var(--muted);flex:1}
+.product-meta{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;gap:.5rem}
+.like-btn{
+  background:rgba(31,78,121,.07);border:none;border-radius:999px;cursor:pointer;
+  padding:.34rem .78rem;font-size:.82rem;font-weight:700;color:var(--brand);transition:.22s;
+}
+.like-btn:hover{background:rgba(200,134,42,.18)}
+.like-btn.liked{background:var(--accent);color:#fff}
+.fav-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;cursor:pointer;
+  padding:.34rem .78rem;font-size:.82rem;font-weight:700;color:var(--muted);transition:.22s;
+}
+.fav-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.fav-btn.faved{border-color:var(--accent);color:var(--accent);background:#fdf6ea}
+
+/* Stories */
+.story{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+}
+.story-head{display:flex;align-items:center;gap:.85rem;margin-bottom:.8rem}
+.avatar{
+  width:46px;height:46px;border-radius:50%;flex:0 0 auto;object-fit:cover;
+  border:2px solid rgba(47,127,143,.25);
+}
+.story-head strong{display:block;font-size:.96rem;color:#12314c}
+.story-head small{color:var(--muted);font-size:.8rem}
+.story p{font-size:.93rem;color:#3a4855}
+.story-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1rem;align-items:center}
+.ghost-mini{
+  background:#fff;border:1px solid var(--line);border-radius:999px;cursor:pointer;
+  padding:.32rem .8rem;font-size:.8rem;font-weight:700;color:var(--brand);transition:.22s;
+}
+.ghost-mini:hover{background:rgba(31,78,121,.07)}
+.more-text{display:none;font-size:.9rem;color:var(--muted);margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line)}
+.more-text.open{display:block}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:#12314c;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:.2s;
+}
+.faq-q:hover{background:rgba(31,78,121,.05)}
+.faq-q .ico{color:var(--brand-2);font-size:1.1rem;transition:transform .25s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;color:var(--muted);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(135deg,#1f4e79,#2f7f8f);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.5rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin-bottom:.55rem}
+.cta p{color:rgba(255,255,255,.86);font-size:.96rem}
+.cta .btn{background:#fff;color:var(--brand)}
+.cta .btn:hover{background:#eef6f8;transform:translateY(-1px)}
+.cta-actions{display:flex;flex-direction:column;gap:.7rem}
+
+/* Footer */
+.site-footer{background:#12314c;color:rgba(255,255,255,.78);padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:rgba(255,255,255,.82);font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.42rem;font-size:.9rem}
+.footer-brand p{font-size:.9rem;margin-top:.7rem;max-width:24rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.9rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;
+}
+
+/* Back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;transform:translateY(10px);
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:#17405f}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#12314c;color:#fff;padding:.68rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;z-index:80;opacity:0;pointer-events:none;
+  transition:.3s;box-shadow:0 10px 26px rgba(18,49,76,.32);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .product-grid{grid-template-columns:repeat(3,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-bar{flex-wrap:wrap;padding:.7rem 0}
+  .nav-toggle{display:block}
+  .nav{
+    width:100%;flex-direction:column;align-items:stretch;gap:.2rem;
+    max-height:0;overflow:hidden;transition:max-height .35s ease;margin-left:0;
+  }
+  .nav.open{max-height:26rem;padding-bottom:.6rem}
+  .nav a{padding:.62rem .8rem;border-radius:10px}
+  .hero-grid{grid-template-columns:1fr}
+  .feature{grid-template-columns:1fr}
+  .feature.reverse .feature-media{order:0}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .product-grid{grid-template-columns:repeat(2,1fr)}
+  .cta{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;max-width:none}
+}
+@media (max-width:520px){
+  .product-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .btn{width:100%}
+  .cta-actions .btn{width:100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="琪棋久久 品牌首页">
+      <span class="dot" aria-hidden="true"></span>琪棋久久
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开或折叠导航" aria-expanded="false" aria-controls="mainNav">☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#about" class="active">品牌故事</a>
+      <a href="#craft">匠心工艺</a>
+      <a href="#products">棋具系列</a>
+      <a href="#course">棋艺课程</a>
+      <a href="#story">玩家故事</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">国风棋艺生活方式品牌</span>
+        <h1 id="hero-title">以<span class="hl">琪棋久久</span>为约，把一盘好棋下得又长又久</h1>
+        <p class="lead">琪棋久久专注棋艺文化与桌面棋具的日常化表达。我们相信，棋不只是胜负的较量，更是可以陪着人长长久久的生活习惯。从选料、打磨到课程、社群，琪棋久久希望每一方棋盘都能成为家里那张最想坐的桌子。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览棋具系列</a>
+          <a class="btn btn-ghost" href="#course">预约体验课程</a>
+        </div>
+        <div class="hero-stats" aria-label="品牌数据概览">
+          <div><b>12年</b><span>棋具打磨团队经验</span></div>
+          <div><b>48城</b><span>线下棋艺体验点</span></div>
+          <div><b>9.6万</b><span>琪棋久久社群会员</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=70" alt="琪棋久久木质棋具摆放在自然光下的桌面场景" width="1200" height="900" loading="eager">
+        <figcaption>琪棋久久经典胡桃木棋具，让对弈成为家中最有温度的一角。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Story</span>
+        <h2>琪棋久久：把东方棋理，放进现代人的客厅</h2>
+        <p>我们从一个很朴素的问题出发——为什么很多人小时候学过棋，长大后却再也不碰了？琪棋久久的答案是：缺一件愿意长期摆在生活里的棋具，和一群能一起坐下的人。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>为日常而生的棋具</h3>
+          <p>琪棋久久拒绝把棋具做成只在柜子里落灰的藏品。我们选择温润的木料与恰到好处的尺寸，棋盘收起后可以当作茶几摆件，展开即是两人世界。每一款棋具都经过至少三轮收纳与手感测试，确保长期使用不起腻、不松散。</p>
+          <span class="tag">实用收纳设计</span>
+        </article>
+        <article class="card">
+          <h3>有温度的棋艺课程</h3>
+          <p>琪棋久久的课程不追求速成，而是从规则、礼仪、局势判断逐层展开。每位学员都会得到一张属于自己的成长曲线，记录从第一手到第一百手的思考变化。课程覆盖入门体验、亲子共学与进阶复盘三个层次。</p>
+          <span class="tag">分层课程体系</span>
+        </article>
+        <article class="card">
+          <h3>长久的玩家社群</h3>
+          <p>线下的「久久棋会」每周在多个城市同时开桌，线上线下同步复盘。社群内设有棋谱分享、残局挑战与月度友谊赛，积分不清零，棋友不散场，是琪棋久久最看重的长期主义。</p>
+          <span class="tag">社群化运营</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Craft feature -->
+  <section id="craft" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="feature">
+        <div class="feature-media">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1100&q=70" alt="琪棋久久工坊内工匠打磨木质棋具的细节特写" width="1100" height="820" loading="lazy">
+        </div>
+        <div>
+          <div class="section-head" style="margin-bottom:1rem">
+            <span class="eyebrow">Craftsmanship</span>
+            <h2>从一块木料到一副棋：琪棋久久的六道工序</h2>
+            <p>一块木料要成为琪棋久久的棋具，需要经过选料、阴干、开料、精磨、上蜡与静置六个阶段，全程不刻意追求速成，让材料与时间共同决定手感。</p>
+          </div>
+          <ul class="checks">
+            <li>选料：只取纹理顺直、含水率稳定的优质硬木，剔除结疤与暗裂。</li>
+            <li>阴干：自然阴干 90 天以上，让木材内部应力充分释放。</li>
+            <li>精磨：由 240 目逐级打磨至 2000 目，落子声清脆而不刺耳。</li>
+            <li>上蜡：采用天然木蜡，保留木纹呼吸感，同时形成隐形保护层。</li>
+            <li>静置：成品静置 7 天后回检，确保每副棋的尺寸误差在可控范围。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products with filters and interactions -->
+  <section id="products">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Collections</span>
+        <h2>琪棋久久棋具系列：按生活方式挑选你的那一副</h2>
+        <p>点击下方标签筛选不同场景的棋具，喜欢的款式可以点「收藏」标记心愿，也可以在下方点赞表达偏好。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="棋具系列筛选">
+        <button class="chip active" data-filter="all">全部系列</button>
+        <button class="chip" data-filter="home">家用日常</button>
+        <button class="chip" data-filter="travel">随身便携</button>
+        <button class="chip" data-filter="gift">礼赠雅集</button>
+        <button class="chip" data-filter="classic">经典木质</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-cat="home classic">
+          <img src="https://images.unsplash.com/photo-1529699211952-734e80c4d42b?auto=format&fit=crop&w=700&q=70" alt="琪棋久久胡桃木折叠棋盘家用款" width="700" height="700" loading="lazy">
+          <div class="product-body">
+            <h3>胡桃木折叠棋盘</h3>
+            <p class="price">¥ 468</p>
+            <p>折叠后厚度仅 3.2 厘米，配磁吸棋子，适合客厅与书房日常对弈。</p>
+            <div class="product-meta">
+              <button class="like-btn" data-likes="128">♡ 128</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="travel">
+          <img src="https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=700&q=70" alt="琪棋久久随身便携布袋棋具套装" width="700" height="700" loading="lazy">
+          <div class="product-body">
+            <h3>随身布袋棋具</h3>
+            <p class="price">¥ 199</p>
+            <p>帆布收纳、轻量木质，通勤与露营都能随时开局。</p>
+            <div class="product-meta">
+              <button class="like-btn" data-likes="86">♡ 86</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="gift class=">
+          <img src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=700&q=70" alt="琪棋久久礼赠雅集棋具礼盒含棋盘与棋罐" width="700" height="700" loading="lazy">
+          <div class="product-body">
+            <h3>雅集礼盒套装</h3>
+            <p class="price">¥ 1280</p>
+            <p>含双棋罐、手写说明书与丝绒内衬，适合节日与商务馈赠。</p>
+            <div class="product-meta">
+              <button class="like-btn" data-likes="214">♡ 214</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="classic home">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="琪棋久久经典实木棋桌长桌款" width="700" height="700" loading="lazy">
+          <div class="product-body">
+            <h3>经典实木棋桌</h3>
+            <p class="price">¥ 2680</p>
+            <p>整板拼接的实木棋桌，落子声沉稳，是家中长期使用的对弈角。</p>
+            <div class="product-meta">
+              <button class="like-btn" data-likes="175">♡ 175</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="travel">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=70" alt="琪棋久久磁吸旅行棋盘套装" width="700" height="700" loading="lazy">
+          <div class="product-body">
+            <h3>磁吸旅行棋盘</h3>
+            <p class="price">¥ 269</p>
+            <p>强力磁吸防散落，高铁与小桌板也能稳稳下完一局。</p>
+            <div class="product-meta">
+              <button class="like-btn" data-likes="93">♡ 93</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="gift classic">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=700&q=70" alt="琪棋久久青铜色棋子纪念礼盒" width="700" height="700" loading="lazy">
+          <div class="product-body">
+            <h3>青铜色纪念棋子</h3>
+            <p class="price">¥ 980</p>
+            <p>哑光青铜色涂装，棋子手感温润，适合作为纪念日藏品。</p>
+            <div class="product-meta">
+              <button class="like-btn" data-likes="152">♡ 152</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="home">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=700&q=70" alt="琪棋久久客厅茶几棋具组合场景" width="700" height="700" loading="lazy">
+          <div class="product-body">
+            <h3>客厅茶几棋具组</h3>
+            <p class="price">¥ 899</p>
+            <p>棋盘可作茶几面，收纳与待客兼顾，适合小户型家庭。</p>
+            <div class="product-meta">
+              <button class="like-btn" data-likes="141">♡ 141</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="gift travel">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=700&q=70" alt="琪棋久久新会友轻量棋子礼袋" width="700" height="700" loading="lazy">
+          <div class="product-body">
+            <h3>新会友轻量棋子</h3>
+            <p class="price">¥ 168</p>
+            <p>入门友好，三步上手规则卡随袋附送，适合咖啡店约棋。</p>
+            <div class="product-meta">
+              <button class="like-btn" data-likes="104">♡ 104</button>
+              <button class="fav-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Course -->
+  <section id="course" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Learning Path</span>
+        <h2>琪棋久久棋艺课程：从第一手到第一场友谊赛</h2>
+        <p>我们把课程拆成四个阶段，每一阶段都有明确的能力目标与陪练时长，不追求速成，只追求下得久、下得舒服。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3>入门体验课 · 90 分钟</h3>
+          <p>从棋盘方位、子力价值到基础定式，用一局完整的对局把规则讲清楚。课后附赠琪棋久久规则速记卡，回家即可与家人复盘。</p>
+          <span class="tag">适合零基础</span>
+        </article>
+        <article class="card">
+          <h3>亲子共学课 · 8 次</h3>
+          <p>家长与孩子同桌学习，课程穿插趣味残局与出题挑战。琪棋久久相信，一起坐下这件事本身，比赢一局更值得被记住。</p>
+          <span class="tag">周末班可选</span>
+        </article>
+        <article class="card">
+          <h3>局势判断进阶课 · 12 次</h3>
+          <p>围绕中盘判断、得失计算与时间管理展开，每节课配套一次线上复盘，帮助学员建立稳定的思考框架。</p>
+          <span class="tag">需基础对局经验</span>
+        </article>
+        <article class="card">
+          <h3>久久棋会 · 常驻开放</h3>
+          <p>每周固定时间开桌，线上线下同步。棋友可自带棋具，也可借用琪棋久久提供的一套。积分制度长期有效，年底设年度棋友榜单。</p>
+          <span class="tag">会员免费参与</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Community Voices</span>
+        <h2>玩家故事：他们为什么愿意留在琪棋久久</h2>
+        <p>来自不同城市、不同年龄的棋友，因为一副棋、一张桌子留了下来。以下是他们分享的真实片段。</p>
+      </div>
+      <div class="grid-3">
+        <article class="story">
+          <div class="story-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=70" alt="琪棋久久棋友陈先生头像" width="160" height="160" loading="lazy">
+            <div>
+              <strong>陈先生 · 杭州</strong>
+              <small>会员 3 年</small>
+            </div>
+          </div>
+          <p>「以前买的棋具用两次就收进柜子。胡桃木折叠棋盘解决了我的问题，周末摊在主桌上，孩子自己就会来摆子。」</p>
+          <div class="story-actions">
+            <button class="ghost-mini js-like" data-likes="31">♡ 31</button>
+            <button class="ghost-mini js-more">展开全文</button>
+          </div>
+          <div class="more-text">陈先生说，家里现在有了固定的「对弈时间」，每周六晚上停电也只点灯下棋。他甚至给棋盘设计了专属的防尘布，做成了琪棋久久棋友圈里的热门分享。</div>
+        </article>
+
+        <article class="story">
+          <div class="story-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=70" alt="琪棋久久棋友林女士头像" width="160" height="160" loading="lazy">
+            <div>
+              <strong>林女士 · 成都</strong>
+              <small>亲子共学课学员家长</small>
+            </div>
+          </div>
+          <p>「我原本只想让孩子学点逻辑，结果自己也被拉进棋局。现在我们母女俩互相“绝杀”，关系比从前更像队友。」</p>
+          <div class="story-actions">
+            <button class="ghost-mini js-like" data-likes="44">♡ 44</button>
+            <button class="ghost-mini js-more">展开全文</button>
+          </div>
+          <div class="more-text">林女士提到，琪棋久久的课程记录让她第一次看清孩子思考问题的步骤：先看规则、再试错、最后总结。她说这比分数更能说明孩子的成长。</div>
+        </article>
+
+        <article class="story">
+          <div class="story-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=70" alt="琪棋久久棋友周同学头像" width="160" height="160" loading="lazy">
+            <div>
+              <strong>周同学 · 武汉</strong>
+              <small>久久棋会常驻棋友</small>
+            </div>
+          </div>
+          <p>「棋会的积分不清零，这个设计很妙。哪怕我这个月输光了，下个月依然有动力坐回来，因为起点还记得我。」</p>
+          <div class="story-actions">
+            <button class="ghost-mini js-like" data-likes="27">♡ 27</button>
+            <button class="ghost-mini js-more">展开全文</button>
+          </div>
+          <div class="more-text">周同学最喜欢的是复盘环节。他认为琪棋久久把「把棋下明白」放在「把棋下赢」前面，这种氛围让他愿意再来一百次。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于琪棋久久的常见问题</h2>
+        <p>关于棋具保养、课程安排与社群加入，以下是最常被问到的几件事。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">琪棋久久的木质棋具需要特别保养吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">日常只需干布擦拭，避免长期暴晒与潮湿环境。每半年可用少量木蜡油薄涂一次，琪棋久久随盒附赠的养护卡片上有具体步骤说明。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">零基础可以直接上课程吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以。入门体验课专为零基础设计，90 分钟内完成规则讲解与一局完整对弈，不适合入门之外的进阶内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久久棋会需要预约吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议提前预约座位，线上棋会无需预约。线下棋会每场上限 24 人，会员可优先锁定席位。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">礼盒可以定制刻字吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a">雅集礼盒与青铜色纪念棋子支持个性化刻字，刻字内容建议控制在 8 个汉字以内，以便保持棋罐盖面的整体美感。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>让琪棋久久，陪你把这盘棋下得久一点</h2>
+          <p>订阅琪棋久久会员通讯，每月收到一封棋艺主题信件：一篇棋局解析、一次棋友分享，以及一条关于生活与节奏的短句。我们不发促销轰炸，只发值得坐下来读一读的内容。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn" id="copyLink">复制本页链接</button>
+          <button class="btn" id="shareBtn">分享给棋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>琪棋久久</h3>
+        <p>国风棋艺生活方式品牌。以棋具、课程与社群，把棋文化带进更多人的日常，让每一次落子都有长久的回响。</p>
+      </div>
+      <div>
+        <h3>品牌板块</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#craft">匠心工艺</a></li>
+          <li><a href="#products">棋具系列</a></li>
+          <li><a href="#course">棋艺课程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>棋友服务</h3>
+        <ul>
+          <li><a href="#story">玩家故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#course">久久棋会</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>邮箱：hello@qiqijiujiu.example</li>
+          <li>服务时间：每日 9:00 - 21:00</li>
+          <li>微信公众号：琪棋久久</li>
+          <li>体验点：全国 48 城</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 琪棋久久 · 保留所有权利</span>
+      <span>以棋会友，久处不厌</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "琪棋久久",
+  "description": "琪棋久久是专注国风棋艺生活方式的品牌，提供桌面棋具、棋艺课程与玩家社群。",
+  "slogan": "以棋会友，久处不厌",
+  "url": "https://www.qiqijiujiu.example/",
+  "foundingDate": "2014",
+  "areaServed": "中国",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "琪棋久久",
+  "url": "https://www.qiqijiujiu.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.qiqijiujiu.example/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Active nav on scroll */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('section[id]'));
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  function syncNav(){
+    var y = window.scrollY + 110;
+    var current = null;
+    sections.forEach(function(s){
+      if(s.offsetTop <= y) current = s.id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').slice(1);
+      a.classList.toggle('active', href === current);
+    });
+  }
+  window.addEventListener('scroll', syncNav, {passive:true});
+  syncNav();
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Product filter */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var products = Array.prototype.slice.call(document.querySelectorAll('#productGrid .product'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      products.forEach(function(p){
+        var cats = p.getAttribute('data-cat') || '';
+        var match = (f === 'all') || cats.indexOf(f) !== -1;
+        p.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      showToast('已筛选：' + chip.textContent.trim() + '（' + visible + ' 款）');
+    });
+  });
+
+  /* Like buttons (products) */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+      showToast(liked ? '已为这款棋具点赞' : '已取消点赞');
+    });
+  });
+
+  /* Favorite buttons */
+  Array.prototype.forEach.call(document.querySelectorAll('.fav-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.textContent = faved ? '已收藏' : '收藏';
+      showToast(faved ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* Story like buttons */
+  Array.prototype.forEach.call(document.querySelectorAll('.js-like'), function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.style.background = liked ? 'rgba(200,134,42,.22)' : '';
+      btn.textContent = (liked ? '♥ ' : '♡ ') + (liked ? base + 1 : base);
+      showToast(liked ? '感谢你的共鸣' : '已取消点赞');
+    });
+  });
+
+  /* Story expand */
+  Array.prototype.forEach.call(document.querySelectorAll('.js-more'), function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.closest('.story').querySelector('.more-text');
+      var open = text.classList.toggle('open');
+      btn.textContent = open ? '收起全文' : '展开全文';
+    });
+  });
+
+  /* FAQ accordion */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-q'), function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Copy link */
+  var copyLink = document.getElementById('copyLink');
+  copyLink.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给棋友吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* Share */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({
+        title: '琪棋久久',
+        text: '以琪棋久久为约，把一盘好棋下得又长又久',
+        url: window.location.href
+      }).catch(function(){});
+    } else {
+      showToast('分享提示：请复制链接发送给好友');
+    }
+  });
+})();
+</script>
+</body>
+</html>
