@@ -1,0 +1,1090 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春暖花开杏把社区_杏花主题邻里生活_春季园艺与杏花文化</title>
+<meta name="description" content="春暖花开杏把社区是围绕杏花主题的邻里生活社区，提供春季赏花路线、杏树养护指南、手作集市与邻里活动资讯。">
+<meta name="keywords" content="春暖花开杏把社区,杏花社区,春季邻里生活,杏树养护,杏花节,社区园艺">
+<link rel="canonical" href="https://www.xingba-community.example/">
+<meta property="og:title" content="春暖花开杏把社区_杏花主题邻里生活_春季园艺与杏花文化">
+<meta property="og:description" content="春暖花开杏把社区，让邻里在杏花盛开的季节里相遇、共建、共享春日时光。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#d4557a;
+  --brand-dark:#a8325a;
+  --brand-soft:#fdeaf0;
+  --accent:#3f8f6f;
+  --accent-soft:#e6f4ee;
+  --ink:#2b2333;
+  --ink-2:#5a5065;
+  --line:#e6dde6;
+  --bg:#fbf7fa;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(90,60,90,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+
+/* 顶部条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),#e8839f 55%,var(--accent));
+  color:#fff;font-size:.82rem;
+  padding:.45rem 1rem;text-align:center;letter-spacing:.02em;
+}
+.topbar b{font-weight:600}
+
+/* 头部 */
+header.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1rem;
+  display:flex;align-items:center;gap:1rem;flex-wrap:wrap;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+  display:flex;align-items:center;gap:.4rem;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:50% 50% 50% 6px;
+  background:linear-gradient(135deg,var(--brand),#f0a8bf);
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+  flex:0 0 auto;
+}
+nav.main-nav{margin-left:auto}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+.nav-list{display:flex;gap:.25rem;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .78rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-list a:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.nav-list a.active{background:var(--brand);color:#fff}
+.head-search{
+  display:flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem;
+  background:#fff;min-width:200px;
+}
+.head-search input{
+  border:0;outline:0;font-size:.9rem;width:100%;background:transparent;color:var(--ink);
+  font-family:inherit;
+}
+.head-search input:focus-visible{outline:none}
+.head-search:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-soft)}
+.head-search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.28rem .75rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+  transition:background .2s;
+}
+.head-search button:hover{background:var(--brand-dark)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 15% 20%,rgba(255,255,255,.55),transparent 45%),
+    linear-gradient(135deg,#f8dbe5 0%,#f3e9f2 45%,#dff0e8 100%);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:3.2rem 1rem 3.4rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.hero-tag{
+  display:inline-block;background:#fff;color:var(--brand-dark);
+  border:1px solid #f0cdd9;border-radius:999px;
+  padding:.25rem .85rem;font-size:.8rem;font-weight:600;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.32;margin:0 0 1rem;
+  letter-spacing:.01em;color:#3a2740;
+}
+.hero h1 span{color:var(--brand-dark)}
+.hero p.lead{font-size:1.02rem;color:#5d5064;margin:0 0 1.5rem;max-width:36em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  cursor:pointer;border:1px solid transparent;font-family:inherit;transition:transform .15s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(212,85,122,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#efc9d6}
+.btn-ghost:hover{background:var(--brand-soft)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;background:#fff;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:flex;gap:1.4rem;margin-top:1.4rem;flex-wrap:wrap;
+}
+.hero-stats div{font-size:.86rem;color:#6a5c72}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+
+/* 通用区块 */
+section{padding:3.2rem 0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1rem}
+.sec-head{margin-bottom:1.8rem;max-width:46em}
+.sec-head h2{
+  font-size:clamp(1.35rem,2.8vw,1.9rem);margin:0 0 .5rem;color:#3a2740;
+}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.97rem}
+.sec-kicker{
+  font-size:.78rem;font-weight:700;letter-spacing:.16em;color:var(--accent);
+  text-transform:uppercase;margin-bottom:.4rem;
+}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 2px 10px rgba(120,90,120,.06);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-4px);box-shadow:var(--shadow);border-color:#ecc9d7;
+}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.04)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45;color:#3a2740}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.2rem}
+.tag{
+  font-size:.74rem;padding:.14rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#2f7057;
+}
+.tag.pink{background:var(--brand-soft);color:var(--brand-dark)}
+.card-foot{
+  display:flex;align-items:center;gap:.5rem;padding-top:.6rem;margin-top:.3rem;
+  border-top:1px dashed var(--line);
+}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.28rem .7rem;font-size:.8rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{background:var(--brand-soft);color:var(--brand-dark);border-color:#efc9d6}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.icon-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand)}
+.icon-btn.saved{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+/* 筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.38rem .95rem;font-size:.87rem;cursor:pointer;font-family:inherit;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.chip:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty-hint{
+  display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:14px;
+  text-align:center;color:var(--ink-2);font-size:.92rem;background:#fff;
+}
+
+/* 杏花时节时间轴 */
+.timeline{display:grid;gap:1px;background:var(--line);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line)}
+.tl-row{
+  background:#fff;padding:1.05rem 1.2rem;display:grid;grid-template-columns:120px 1fr;gap:1rem;align-items:start;
+}
+.tl-row .month{font-weight:700;color:var(--brand-dark);font-size:.95rem}
+.tl-row p{margin:.2rem 0 0;font-size:.9rem;color:var(--ink-2)}
+.tl-row h3{margin:0;font-size:1rem;color:#3a2740}
+
+/* 数据条 */
+.stats-band{background:linear-gradient(120deg,#f6e3ec,#e8f3ee);border-radius:22px;padding:2rem 1.2rem}
+.stats-grid{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;text-align:center}
+.stats-grid strong{display:block;font-size:1.9rem;color:var(--brand-dark);line-height:1.2}
+.stats-grid span{font-size:.86rem;color:var(--ink-2)}
+
+/* 面板块 */
+.quote-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+blockquote{
+  margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:0 2px 10px rgba(120,90,120,.05);
+  border-left:4px solid var(--brand);
+}
+blockquote p{margin:0 0 .7rem;font-size:.94rem;color:var(--ink-2)}
+blockquote cite{font-style:normal;font-size:.84rem;color:var(--brand-dark);font-weight:600}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem .2rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:#efc9d6;box-shadow:0 4px 16px rgba(180,110,140,.10)}
+details.faq summary{
+  cursor:pointer;padding:.85rem 1.1rem;font-weight:600;font-size:.98rem;color:#3a2740;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";color:var(--brand);font-weight:700;font-size:1.15rem;line-height:1;
+  transition:transform .2s;
+}
+details.faq[open] summary::after{content:"−";transform:rotate(0)}
+details.faq summary:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:12px}
+.faq-answer{padding:0 1.1rem 1rem;font-size:.92rem;color:var(--ink-2)}
+
+/* 评论 */
+.comment-list{display:grid;gap:.9rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.1rem;
+}
+.comment-head{display:flex;justify-content:space-between;gap:.8rem;font-size:.84rem;color:var(--brand-dark);font-weight:600}
+.comment-head span.time{color:#8b7f96;font-weight:400}
+.comment p{margin:.4rem 0 0;font-size:.9rem;color:var(--ink-2)}
+.comment-form{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;margin-top:1rem;display:grid;gap:.6rem}
+.comment-form input,.comment-form textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.9rem;color:var(--ink);background:#fdfbfd;
+}
+.comment-form input:focus-visible,.comment-form textarea:focus-visible{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.comment-form textarea{min-height:80px;resize:vertical}
+.collapsed{display:none}
+
+/* 投稿弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(43,35,51,.55);
+  display:none;align-items:center;justify-content:center;padding:1rem;z-index:100;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.4rem 1.4rem 1.6rem;
+  box-shadow:0 20px 60px rgba(40,20,50,.35);position:relative;
+}
+.modal h3{margin:0 0 .5rem;font-size:1.1rem;color:#3a2740}
+.modal p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-2)}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:var(--brand-soft);
+  color:var(--brand-dark);width:32px;height:32px;border-radius:50%;font-size:1rem;cursor:pointer;
+}
+.modal-close:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font-family:inherit;font-size:.9rem;margin-bottom:.7rem;
+}
+.modal textarea{min-height:90px;resize:vertical}
+.form-note{font-size:.82rem;color:var(--accent);min-height:1.2em}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#3a2740;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+  box-shadow:0 10px 30px rgba(40,20,50,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(212,85,122,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* 页脚 */
+footer.site-foot{
+  background:#33263c;color:#e8dfee;padding:2.6rem 0 1.6rem;margin-top:2rem;
+}
+.foot-grid{max-width:1180px;margin:0 auto;padding:0 1rem;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h4{font-size:.95rem;margin:0 0 .8rem;color:#fff}
+footer p,footer li{font-size:.86rem;color:#c3b6cd;line-height:1.9}
+footer li a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{
+  max-width:1180px;margin:1.6rem auto 0;padding:1rem 1rem 0;border-top:1px solid #4a3a55;
+  font-size:.8rem;color:#a394b0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero{padding-bottom:1rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{font-size:97%}
+  .nav-toggle{display:inline-block;margin-left:auto}
+  nav.main-nav{order:3;flex:1 1 100%;margin-left:0;display:none}
+  nav.main-nav.open{display:block}
+  .nav-list{flex-direction:column;gap:.1rem;padding:.4rem 0}
+  .nav-list a{padding:.6rem .8rem}
+  .head-search{order:2;flex:1 1 auto;min-width:0;margin-left:.5rem}
+  .head-inner{gap:.6rem}
+  section{padding:2.4rem 0}
+  .tl-row{grid-template-columns:1fr;gap:.3rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:480px){
+  .logo{font-size:1.06rem}
+  .head-search button{padding:.28rem .55rem;font-size:.76rem}
+  .btn{padding:.62rem 1.1rem;font-size:.9rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"春暖花开杏把社区",
+  "url":"https://www.xingba-community.example/",
+  "description":"春暖花开杏把社区是围绕杏花主题的邻里生活社区，提供春季赏花路线、杏树养护指南、手作集市与邻里活动资讯。",
+  "areaServed":"中国",
+  "foundingDate":"2019-03-21",
+  "sameAs":["https://www.xingba-community.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"春暖花开杏把社区",
+  "url":"https://www.xingba-community.example/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xingba-community.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar" role="note">
+  <b>杏花季限时</b> · 春暖花开杏把社区 2027 春季赏花路线与邻里小集开放预约，报名截止 3 月 5 日
+</div>
+
+<header class="site-head">
+  <div class="head-inner">
+    <a href="#top" class="logo" aria-label="春暖花开杏把社区首页">
+      <span class="logo-mark" aria-hidden="true">杏</span>春暖花开杏把社区
+    </a>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#topics" class="nav-link">杏花话题</a></li>
+        <li><a href="#calendar" class="nav-link">赏花时节</a></li>
+        <li><a href="#garden" class="nav-link">杏树养护</a></li>
+        <li><a href="#stories" class="nav-link">邻里故事</a></li>
+        <li><a href="#voices" class="nav-link">社区口碑</a></li>
+        <li><a href="#faq" class="nav-link">常见问答</a></li>
+      </ul>
+    </nav>
+
+    <div class="head-search" role="search">
+      <label for="siteSearch" class="sr-only" style="position:absolute;left:-9999px">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜杏花路线、养护或活动" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+
+    <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-tag">杏花主题邻里生活平台</span>
+        <h1 id="heroTitle">在<span>春暖花开杏把社区</span>，把春天交给邻居一起过</h1>
+        <p class="lead">
+          从杏花初绽的第一周开始，到青杏挂枝的整个春天，春暖花开杏把社区把赏花路线、树下课堂、
+          手作小集与邻里互助整理成一份可执行的春日清单。你可以跟着地图找到几棵老杏树，
+          也可以报名参加一场杏花枝修剪课，再带上自家做的杏酱，在树下坐一整个下午。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览本期杏花话题</a>
+          <button class="btn btn-ghost" type="button" id="openSubmit">我要投稿春日见闻</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>38</strong>个常驻邻里小组</div>
+          <div><strong>126</strong>棵挂牌老杏树</div>
+          <div><strong>54</strong>场春日线下活动</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522748906645-95d8adfd52c7?auto=format&fit=crop&w=1000&q=70"
+             alt="春暖花开杏把社区里盛开的杏花枝，粉白色花瓣在春日阳光下舒展" loading="eager" width="1000" height="750">
+        <figcaption style="position:absolute;left:-9999px">杏花盛开的社区街角</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 话题 -->
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Spring Topics</div>
+        <h2 id="topicsTitle">本期杏花话题：从树下出发的六件小事</h2>
+        <p>
+          春暖花开杏把社区每周都会整理一批与杏花、杏树和邻里生活相关的实用内容。下面这些话题覆盖赏花、养护、
+          餐桌、手作与社区共建，按你当天的空闲时间挑一件去做就好。
+        </p>
+      </div>
+
+      <div class="filters" role="group" aria-label="话题标签筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="赏花" aria-pressed="false">赏花路线</button>
+        <button class="chip" type="button" data-filter="养护" aria-pressed="false">杏树养护</button>
+        <button class="chip" type="button" data-filter="餐桌" aria-pressed="false">春日餐桌</button>
+        <button class="chip" type="button" data-filter="手作" aria-pressed="false">手作小集</button>
+        <button class="chip" type="button" data-filter="共建" aria-pressed="false">邻里共建</button>
+      </div>
+
+      <div class="grid grid-3" id="topicGrid">
+        <article class="card" data-tags="赏花">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70"
+                 alt="杏花道上成排开放的杏树，适合春暖花开杏把社区推荐的城郊赏花路线" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>七条步行赏花路线，最远的也只走两小时</h3>
+            <p>沿河堤、老厂区围墙与社区北侧坡地，是我们反复走过、坡度平缓的三类路线。每条线路都标注了长椅位置、饮水点和适合推婴儿车的路段。</p>
+            <div class="tag-row"><span class="tag">赏花</span><span class="tag pink">步行</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="126">♡ 126</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="养护">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=800&q=70"
+                 alt="社区志愿者在春暖花开杏把社区的杏树旁进行春季修剪，手持修枝剪" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>花后两周，是给杏树疏枝的最佳窗口</h3>
+            <p>杏树花期短、萌芽早，花后修剪要抓住新梢长到十五厘米左右的阶段。我们把社区园艺师的操作步骤整理成四步，新手照做也不会伤到主干。</p>
+            <div class="tag-row"><span class="tag">养护</span><span class="tag pink">修剪</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="89">♡ 89</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="餐桌">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=800&q=70"
+                 alt="用新鲜青杏和杏花制作的春日果酱与饮品，摆在木质餐桌上" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>青杏入菜：酸得刚刚好的三种家常做法</h3>
+            <p>青杏腌制、杏肉焯水和杏核仁去苦，是邻里厨房里流传最广的三个技巧。文中附上低糖杏酱比例，适合家里有小朋友的家庭。</p>
+            <div class="tag-row"><span class="tag">餐桌</span><span class="tag pink">食谱</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="142">♡ 142</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手作">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=70"
+                 alt="春暖花开杏把社区手作小集上的花瓣书签与干花材料" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>杏花标本与干花书签，小集上最受欢迎的手作</h3>
+            <p>捡来的落花不必压成一团，我们用纸巾夹层加两本重书的土办法，教你在家做出平整的杏花标本。小集现场提供热压工具与卡纸。</p>
+            <div class="tag-row"><span class="tag">手作</span><span class="tag pink">市集</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="74">♡ 74</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="共建">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&w=800&q=70"
+                 alt="居民在春暖花开杏把社区的杏树下共同布置长椅与花箱" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>一棵树的认养手册：从挂牌到秋收</h3>
+            <p>认养不是花钱买名字，而是要承担浇水、松土与围栏维护。手册里写清了责任分担方式、交接流程，以及每季一次的树况记录表。</p>
+            <div class="tag-row"><span class="tag">共建</span><span class="tag pink">认养</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="58">♡ 58</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="赏花 共建">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1508963493744-76fce69379c0?auto=format&fit=crop&w=800&q=70"
+                 alt="杏花树下铺开野餐垫的邻里野餐场景，社区志愿者正在摆放食物" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>树下野餐会：一张长桌，四十一个人</h3>
+            <p>野餐会不设主持、不排节目，只约定三件事：不留垃圾、不折花枝、带一份可以分享的食物。去年秋天我们在这张桌子上吃了三十七道家常菜。</p>
+            <div class="tag-row"><span class="tag">共建</span><span class="tag pink">集会</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" type="button" data-count="103">♡ 103</button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">当前标签下没有话题，换个标签试试，或使用顶部搜索框查找“杏花”相关内容。</p>
+    </div>
+  </section>
+
+  <!-- 数据带 -->
+  <section aria-label="社区数据">
+    <div class="wrap">
+      <div class="stats-band">
+        <div class="stats-grid">
+          <div><strong>2019</strong><span>社区发起于杏花季</span></div>
+          <div><strong>3.2 万</strong><span>注册邻里成员</span></div>
+          <div><strong>126 棵</strong><span>挂牌可追溯的杏树</span></div>
+          <div><strong>94%</strong><span>活动参与者愿意再来</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赏花时节 -->
+  <section id="calendar" aria-labelledby="calTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Season Calendar</div>
+        <h2 id="calTitle">赏花时节历：从花信到青杏的三段节奏</h2>
+        <p>
+          杏花怕风雨，花期短，往往在一周内完成盛放与凋落。春暖花开杏把社区按年份气候整理出一份时间轴，
+          帮你把想做的事放在对的日子里：该拍照的时候拍照，该动手的时候动手。
+        </p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-row">
+          <div class="month">2 月下旬</div>
+          <div>
+            <h3>花信初至：先看枝条，再等花</h3>
+            <p>这时候花芽膨大、个别早熟品种冒出粉点，是观察树体状态的好时机。社区会在这段时间组织巡树，检查越冬后的伤口与病枝，并为老树补上挂牌。</p>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="month">3 月上旬</div>
+          <div>
+            <h3>盛花期：一周内完成大部分赏花安排</h3>
+            <p>杏花多先花后叶，成片开放时枝干裸露、花色通透。这个阶段适合开展摄影、标本采集和树下野餐，但要避开浇水与施肥，减少对花器的干扰。</p>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="month">3 月中下旬</div>
+          <div>
+            <h3>花后修剪：给树形做一次整理</h3>
+            <p>花谢后新梢抽生，社区园艺师会带着邻里做疏枝与短截，保留向外生长的结果枝，剪去交叉与下垂的枝条。现场会提供消毒前后的剪具。</p>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="month">4 月至 5 月</div>
+          <div>
+            <h3>青杏期：管住手，也管住嘴</h3>
+            <p>青杏酸涩、杏核尚未成熟，这个阶段的重点是疏果、套袋与病虫观测。小集上会有人带着自家去年熬的杏酱来交换做法，记得留一份给树下的邻座。</p>
+          </div>
+        </div>
+        <div class="tl-row">
+          <div class="month">6 月</div>
+          <div>
+            <h3>采收与总结：把这一季写进记录表</h3>
+            <p>采收分批进行，先熟先摘。社区会统计当季挂果量与树况变化，形成下一年的养护建议，并把参与者的名字写进春季册。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 杏树养护 -->
+  <section id="garden" aria-labelledby="gardenTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Care Guide</div>
+        <h2 id="gardenTitle">杏树养护四件事：水、土、光、剪</h2>
+        <p>
+          杏树耐旱怕涝，喜光忌荫，根系浅而活跃。春暖花开杏把社区的园艺小组把最常见的问题归纳成四件日常小事，
+          无论你家的树在阳台盆栽还是在小区绿地，都能照着做。
+        </p>
+      </div>
+
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-body">
+            <h3>浇水：看土不看表</h3>
+            <p>春季浇水的关键是避免积水。用手指插入根际土壤约两指深，感到干松再浇透。花期保持偏干有助于坐果，青杏期则要稳定供水，防止果实裂口。地栽杏树一次浇透后可间隔七到十天，盆栽需更频繁，但要确保盆底排水孔通畅。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>光照：每天六小时以上</h3>
+            <p>杏树是典型的喜光果树，光照不足会导致枝条徒长、花芽分化减少。阳台上要放在南向，避免被邻近高楼或遮阳棚挡住正午阳光；小区绿地则要留意上方乔木的遮挡，冬季落叶后再评估是否需要调整位置。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>修剪：先看形，再下剪</h3>
+            <p>幼树以培养主干与三到四个主枝为主，成年树侧重疏除过密枝和病虫枝。剪口要斜切、平滑，大枝锯除后涂抹保护剂。工具使用前后用酒精擦拭，避免在邻里之间交叉传播病原。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>病虫：早发现，早处理</h3>
+            <p>杏树常见的流胶与蚜虫多在春季回暖后出现。流胶部位先刮除软化组织再消毒，蚜虫集中在嫩梢时可人工清除或使用温和的皂液喷施。社区每月一次的树况巡查会记录每棵挂牌树的异常情况，供认养人参考。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 邻里故事 -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Neighbor Stories</div>
+        <h2 id="storiesTitle">春日见闻：来自社区的几段真实记录</h2>
+        <p>
+          这些片段来自邻里成员自发投稿，写的是杏花季里具体而发生过的日常。春暖花开杏把社区把它们整理出来，
+          是希望下一次，故事里也有你的名字。
+        </p>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card" data-tags="故事">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=800&q=70"
+                 alt="一位老人在春暖花开杏把社区的杏花树下整理树下的长椅" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>周师傅的第三十棵树</h3>
+            <p>周师傅是社区里最早一批认养人，他负责的编号 7 号杏树今年开得特别密。每天早上六点，他会先绕树走一圈，看看有没有断枝、有没有落叶。他说，树不会说话，但枝条的姿态就是它想告诉你的全部。</p>
+            <div class="tag-row"><span class="tag">邻里故事</span><span class="tag pink">认养</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="故事">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=70"
+                 alt="小孩在杏花树下捡起落花，准备带回家做成干花书签" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>一个七岁孩子的落花账本</h3>
+            <p>小满在杏花季的最后一天捡了一小袋落花，回家压成标本夹在作业本里。她给每一朵花写了日期和位置，她说这样明年就能知道哪棵树开得最早。这个笨办法后来被社区手作小集借走，成了新人的入门教材。</p>
+            <div class="tag-row"><span class="tag">邻里故事</span><span class="tag pink">手作</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="comment-form" aria-labelledby="cmtTitle">
+        <h3 id="cmtTitle" style="margin:0;font-size:1rem;color:#3a2740">写下你的春日片段</h3>
+        <input type="text" id="cmtName" placeholder="你的昵称，例如：杏花弄 3 号" maxlength="20">
+        <textarea id="cmtText" placeholder="描述一棵让你印象深刻的杏树，或一场想再参加一次的活动……" maxlength="300"></textarea>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap;align-items:center">
+          <button class="btn btn-primary" type="button" id="cmtSubmit" style="padding:.55rem 1.2rem">发布片段</button>
+          <button class="btn btn-ghost" type="button" id="cmtToggle" style="padding:.55rem 1.2rem">展开全部评论</button>
+          <span class="form-note" id="cmtNote"></span>
+        </div>
+      </div>
+
+      <div class="comment-list" id="commentList" style="margin-top:1.1rem">
+        <div class="comment">
+          <div class="comment-head"><span>河堤散步的阿姨</span><span class="time">2026-03-14</span></div>
+          <p>跟着赏花路线走了西段，长椅和饮水点都标注得很准。明年能不能加一段夜间路线，想看看路灯下的杏花。</p>
+        </div>
+        <div class="comment">
+          <div class="comment-head"><span>园艺小白阿诚</span><span class="time">2026-03-19</span></div>
+          <p>第一次学疏枝，剪错了一枝结果枝，心疼了半天。园艺师说没事，还教我怎么判断明年新梢的方向，收获很大。</p>
+        </div>
+        <div class="comment collapsed">
+          <div class="comment-head"><span>小集摊主苗苗</span><span class="time">2026-03-22</span></div>
+          <p>干花书签卖得比预想还好，很多人是带着自家孩子来的。希望下次小集能把摊位间距再拉开一点，方便推车。</p>
+        </div>
+        <div class="comment collapsed">
+          <div class="comment-head"><span>7 号认养人周师傅</span><span class="time">2026-04-02</span></div>
+          <p>今年青杏挂得比较密，已经做了一轮疏果。想提醒新认养人：别急着施肥，先看叶色再决定。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section id="voices" aria-labelledby="voicesTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Community Voices</div>
+        <h2 id="voicesTitle">社区口碑：他们怎么说</h2>
+        <p>春暖花开杏把社区的很多安排都来自参与者的反馈，下面这些评价来自近一年的活动回访记录。</p>
+      </div>
+      <div class="quote-grid">
+        <blockquote>
+          <p>“本来只想随便走走，结果在树下跟三位邻居聊了两个小时，还约好了一起去看青杏。这种不刻意的相遇，是最难得的。”</p>
+          <cite>—— 河堤散步的阿姨，赏花路线参与者</cite>
+        </blockquote>
+        <blockquote>
+          <p>“浇水、修剪这些事以前都是瞎弄，现在社区有记录表，每棵树什么情况一目了然。最开心的是孩子也愿意跟着来。”</p>
+          <cite>—— 7 号杏树认养人周师傅</cite>
+        </blockquote>
+        <blockquote>
+          <p>“手作小集不催单、不吆喝，摊主会蹲下来慢慢教你怎么压花。这种节奏在别处真的很少见。”</p>
+          <cite>—— 小集摊主苗苗</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">FAQ</div>
+        <h2 id="faqTitle">常见问答：第一次来春暖花开杏把社区要知道的事</h2>
+        <p>以下问题整理自社区邮箱和线下咨询台，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>我不是本小区住户，可以参加活动吗？</summary>
+          <div class="faq-answer">可以。春暖花开杏把社区的赏花路线、树下课堂与手作小集向所有对杏花和邻里生活感兴趣的人开放。部分认养与养护活动涉及树木责任，会优先安排给常住邻里，但可以以协作者身份参与。</div>
+        </details>
+        <details class="faq">
+          <summary>赏花需要提前预约吗？</summary>
+          <div class="faq-answer">步行路线无需预约，随时可走。树下野餐会、修剪课堂与手作小集受场地和工具数量限制，需要提前在春季报名页登记，报名截止日一般为活动前三天的中午。</div>
+        </details>
+        <details class="faq">
+          <summary>家里阳台能种杏树吗？</summary>
+          <div class="faq-answer">可以，但要选矮化品种并使用直径五十厘米以上的大盆。杏树需光量大、根系怕积水，阳台要保证每天六小时以上直射光，并在盆底铺设排水层。社区园艺小组会在每年春季提供一次免费换盆指导。</div>
+        </details>
+        <details class="faq">
+          <summary>落花可以带走做手作吗？</summary>
+          <div class="faq-answer">可以带走已经落地的花瓣，但请不要攀折花枝、不要摇树。社区在盛花期会设置几处落花收集点，方便大家取用做标本与干花书签。</div>
+        </details>
+        <details class="faq">
+          <summary>如何把内容投稿到春暖花开杏把社区？</summary>
+          <div class="faq-answer">点击页面上的“我要投稿春日见闻”即可填写昵称、标题与正文。稿件经过编辑校对后会发布在“邻里故事”栏目，优秀的养护经验还会被收录进下一季的社区手册。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div>
+      <h4>春暖花开杏把社区</h4>
+      <p>一个围绕杏花主题生长出来的邻里生活社区。我们相信，一棵树能做的事，比一场热闹的活动更长久：它让邻居有理由在同一个季节里反复见面。</p>
+    </div>
+    <div>
+      <h4>快速入口</h4>
+      <ul>
+        <li><a href="#topics">杏花话题</a></li>
+        <li><a href="#calendar">赏花时节历</a></li>
+        <li><a href="#garden">杏树养护指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>参与方式</h4>
+      <ul>
+        <li><a href="#stories">投稿春日见闻</a></li>
+        <li><a href="#calendar">报名春季活动</a></li>
+        <li><a href="#garden">申请杏树认养</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2019–2026 春暖花开杏把社区 · 记录每一个杏花季</span>
+    <span>内容由社区邻里投稿与编辑整理，杏树养护建议请结合本地气候判断。</span>
+  </div>
+</footer>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" id="closeSubmit" aria-label="关闭投稿弹窗">×</button>
+    <h3 id="submitTitle">投稿春日见闻</h3>
+    <p>写下你在杏花季看到的一棵树、一场活动或一个邻居。正文 300 字以内即可，编辑会在三个工作日内回复。</p>
+    <input type="text" id="subTitle" placeholder="标题，例如：在老厂区围墙外看到的第一朵杏花" maxlength="40">
+    <input type="text" id="subNick" placeholder="你的昵称（选填）" maxlength="20">
+    <textarea id="subBody" placeholder="正文内容……" maxlength="300"></textarea>
+    <button class="btn btn-primary" type="button" id="subSend" style="padding:.55rem 1.2rem">提交稿件</button>
+    <p class="form-note" id="subNote"></p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 标签筛选 ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#topicGrid .card'));
+  var emptyHint = document.getElementById('emptyHint');
+  function applyFilter(key){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(/\s+/);
+      var match = (key === 'all') || tags.indexOf(key) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match){ shown++; }
+    });
+    emptyHint.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      applyFilter(chip.getAttribute('data-filter'));
+    });
+  });
+
+  /* ---------- 搜索过滤 ---------- */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chips[0].setAttribute('aria-pressed','true');
+      applyFilter('all');
+      showToast('已恢复显示全部话题');
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var text = card.textContent || '';
+      var match = text.indexOf(q) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match){ shown++; }
+    });
+    emptyHint.style.display = shown === 0 ? 'block' : 'none';
+    emptyHint.textContent = shown === 0
+      ? '没有找到与“' + q + '”相关的杏花话题，试试搜索“杏花”“修剪”或“小集”。'
+      : '已筛选出与“' + q + '”相关的话题。';
+    if(shown > 0){
+      emptyHint.style.display = 'none';
+      showToast('找到 ' + shown + ' 个相关话题');
+      document.getElementById('topics').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chips[0].setAttribute('aria-pressed','true');
+      applyFilter('all');
+    }
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      btn.textContent = (liked ? '❤ ' : '♡ ') + n;
+      if(liked){ showToast('已为这个话题点赞'); }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到我的春日清单' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 评论展开 + 发布 ---------- */
+  var cmtToggle = document.getElementById('cmtToggle');
+  var collapsedItems = document.querySelectorAll('#commentList .comment.collapsed');
+  var expanded = false;
+  cmtToggle.addEventListener('click', function(){
+    expanded = !expanded;
+    collapsedItems.forEach(function(el){
+      el.classList.toggle('collapsed', !expanded);
+    });
+    cmtToggle.textContent = expanded ? '收起评论' : '展开全部评论';
+  });
+
+  var cmtSubmit = document.getElementById('cmtSubmit');
+  var cmtName = document.getElementById('cmtName');
+  var cmtText = document.getElementById('cmtText');
+  var cmtNote = document.getElementById('cmtNote');
+  var commentList = document.getElementById('commentList');
+
+  function todayStr(){
+    var d = new Date();
+    var m = d.getMonth() + 1, day = d.getDate();
+    return d.getFullYear() + '-' + (m < 10 ? '0' + m : m) + '-' + (day < 10 ? '0' + day : day);
+  }
+
+  cmtSubmit.addEventListener('click', function(){
+    var name = cmtName.value.trim();
+    var text = cmtText.value.trim();
+    if(text.length < 5){
+      cmtNote.textContent = '正文至少写 5 个字，方便邻居读懂你的片段。';
+      cmtNote.style.color = '#b8425f';
+      return;
+    }
+    var item = document.createElement('div');
+    item.className = 'comment';
+    var safeName = name || '匿名的邻里';
+    item.innerHTML = '<div class="comment-head"><span></span><span class="time">' + todayStr() + '</span></div><p></p>';
+    item.querySelector('.comment-head span').textContent = safeName;
+    item.querySelector('p').textContent = text;
+    commentList.insertBefore(item, commentList.firstChild);
+    cmtName.value = '';
+    cmtText.value = '';
+    cmtNote.textContent = '已发布，感谢分享你的春日片段。';
+    cmtNote.style.color = '';
+    showToast('评论已发布');
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  var submitMask = document.getElementById('submitMask');
+  var openSubmit = document.getElementById('openSubmit');
+  var closeSubmit = document.getElementById('closeSubmit');
+  var subSend = document.getElementById('subSend');
+  var subNote = document.getElementById('subNote');
+  var subTitle = document.getElementById('subTitle');
+  var subBody = document.getElementById('subBody');
+
+  function openModal(){
+    submitMask.classList.add('open');
+    subTitle.focus();
+  }
+  function closeModal(){
+    submitMask.classList.remove('open');
+  }
+  openSubmit.addEventListener('click', openModal);
+  closeSubmit.addEventListener('click', closeModal);
+  submitMask.addEventListener('click', function(e){
+    if(e.target === submitMask){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && submitMask.classList.contains('open')){ closeModal(); }
+  });
+  subSend.addEventListener('click', function(){
+    if(subTitle.value.trim().length < 4){
+      subNote.textContent = '请先填写一个至少 4 个字的标题。';
+      subNote.style.color = '#b8425f';
+      return;
+    }
+    if(subBody.value.trim().length < 20){
+      subNote.textContent = '正文请至少写 20 个字，方便编辑理解你的见闻。';
+      subNote.style.color = '#b8425f';
+      return;
+    }
+    subNote.style.color = '';
+    subNote.textContent = '稿件已提交，编辑会在三个工作日内通过站内信回复。';
+    subTitle.value = '';
+    subBody.value = '';
+    showToast('投稿成功，感谢参与');
+    setTimeout(closeModal, 1200);
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = ['topics','calendar','garden','stories','voices','faq']
+    .map(function(id){ return document.getElementById(id); })
+    .filter(Boolean);
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  function updateActive(){
+    var y = window.scrollY + 120;
+    var current = null;
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= y){ current = sec.id; }
+    });
+    navLinks.forEach(function(a){
+      var id = a.getAttribute('href').replace('#','');
+      a.classList.toggle('active', id === current);
+    });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+})();
+</script>
+</body>
+</html>
